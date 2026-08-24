@@ -323,6 +323,9 @@ name = "osrs-mcp"
 version = "0.1.0"
 dependencies = [
  "rmcp",
+ "schemars",
+ "serde",
+ "tokio",
 ]
 
 [[package]]

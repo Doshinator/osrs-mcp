@@ -4,4 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-rmcp = "3.1.4"
+rmcp = { version = "3.1.4", features = ["server", "macros"] }
+schemars = "1.2.2"
+serde = "1.0.229"
+tokio = "1.53.1"
